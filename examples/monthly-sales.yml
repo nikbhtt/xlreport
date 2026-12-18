@@ -1,0 +1,68 @@
+title: Monthly sales report
+params:
+  month: "2026-11"
+
+sources:
+  orders: data/orders.csv          # 'Unit Price' arrives as text like ₹1,250.00 and is loaded as a number
+  targets: data/targets.csv        # targets use Indian digit grouping (3,40,000)
+
+kpis:
+  - label: Net revenue
+    format: inr
+    query: |
+      SELECT ROUND(SUM(qty * unit_price * (1 - discount / 100.0)), 2)
+      FROM orders WHERE substr(order_date, 1, 7) = :month
+  - label: Orders
+    format: int
+    query: SELECT COUNT(*) FROM orders WHERE substr(order_date, 1, 7) = :month
+  - label: Average order value
+    format: inr
+    query: |
+      SELECT ROUND(AVG(qty * unit_price * (1 - discount / 100.0)), 2)
+      FROM orders WHERE substr(order_date, 1, 7) = :month
+
+sheets:
+  - name: By region
+    note: Attainment under 90% is red, 100% or more is green
+    query: |
+      WITH rev AS (
+        SELECT region, COUNT(*) AS orders,
+               ROUND(SUM(qty * unit_price * (1 - discount / 100.0)), 2) AS net_revenue
+        FROM orders WHERE substr(order_date, 1, 7) = :month GROUP BY region)
+      SELECT rev.region AS region, rev.orders AS orders, rev.net_revenue AS net_revenue,
+             t.target AS target, ROUND(rev.net_revenue / t.target, 4) AS attainment
+      FROM rev JOIN targets t ON t.region = rev.region AND t.month = :month
+      ORDER BY attainment DESC
+    formats: {orders: int, net_revenue: inr, target: inr, attainment: percent}
+    totals: [orders, net_revenue, target]
+    highlight:
+      - {column: attainment, op: "<", value: 0.9, color: red}
+      - {column: attainment, op: ">=", value: 1.0, color: green}
+    chart: {type: column, x: region, y: [net_revenue, target], title: Revenue vs target}
+
+  - name: Top customers
+    query: |
+      SELECT customer, region, COUNT(*) AS orders,
+             ROUND(SUM(qty * unit_price * (1 - discount / 100.0)), 2) AS net_revenue
+      FROM orders WHERE substr(order_date, 1, 7) = :month
+      GROUP BY customer, region ORDER BY net_revenue DESC LIMIT 10
+    formats: {orders: int, net_revenue: inr}
+    totals: [orders, net_revenue]
+    chart: {type: bar, x: customer, y: net_revenue, title: Top 10 customers}
+
+  - name: Daily trend
+    query: |
+      SELECT order_date AS day, COUNT(*) AS orders,
+             ROUND(SUM(qty * unit_price * (1 - discount / 100.0)), 2) AS net_revenue
+      FROM orders WHERE substr(order_date, 1, 7) = :month
+      GROUP BY order_date ORDER BY order_date
+    formats: {day: date, orders: int, net_revenue: inr}
+    chart: {type: line, x: day, y: net_revenue, title: Net revenue per day}
+
+  - name: Order lines
+    query: |
+      SELECT order_id, order_date, region, customer, product, qty, unit_price, discount,
+             ROUND(qty * unit_price * (1 - discount / 100.0), 2) AS net_amount
+      FROM orders WHERE substr(order_date, 1, 7) = :month ORDER BY order_date, order_id
+    formats: {order_date: date, qty: int, unit_price: inr, discount: number, net_amount: inr}
+    totals: [qty, net_amount]

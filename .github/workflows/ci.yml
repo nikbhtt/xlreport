@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: pytest -q
+      - name: Build the example report
+        run: |
+          xlreport check examples/monthly-sales.yml
+          xlreport build examples/monthly-sales.yml --out monthly-sales.xlsx --as-of 2026-12-01
+      - uses: actions/upload-artifact@v4
+        with:
+          name: example-report-py${{ matrix.python-version }}
+          path: monthly-sales.xlsx

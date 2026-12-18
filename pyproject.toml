@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xlreport"
+version = "0.1.0"
+description = "Build formatted, multi-sheet Excel reports (totals, highlights, charts, KPI summary) from CSV files or SQLite with a YAML spec"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1", "PyYAML>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+xlreport = "xlreport.cli:main"
+
+[tool.setuptools]
+packages = ["xlreport"]

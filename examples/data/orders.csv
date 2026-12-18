@@ -1,0 +1,108 @@
+Order ID,Order Date,Region,Customer,Product,Qty,Unit Price,Discount %
+SO-1001,2026-11-01,South,Kochi Home Needs,Basmati Rice 5kg,9,₹650.00,5
+SO-1002,2026-11-01,North,Delhi Fresh Mart,Detergent 2kg,8,₹310.00,5
+SO-1003,2026-11-01,South,Chennai Supermart,Basmati Rice 5kg,32,₹650.00,2.5
+SO-1004,2026-11-01,North,Agarwal Traders,Basmati Rice 5kg,40,₹650.00,2.5
+SO-1005,2026-11-02,North,Agarwal Traders,Detergent 2kg,8,₹310.00,5
+SO-1006,2026-11-02,West,Pune Provisions,Sunflower Oil 1L,7,165.00,5
+SO-1007,2026-11-03,East,Patna Wholesale,Sunflower Oil 1L,39,165.00,0
+SO-1008,2026-11-03,East,Kolkata Kirana Co,Basmati Rice 5kg,42,₹650.00,5
+SO-1009,2026-11-03,South,Kochi Home Needs,Basmati Rice 5kg,40,₹650.00,0
+SO-1010,2026-11-04,South,Kochi Home Needs,Detergent 2kg,32,₹310.00,0
+SO-1011,2026-11-04,West,Mumbai Corner Stores,Tea 500g,28,260.00,0
+SO-1012,2026-11-05,South,Bengaluru Daily,Sunflower Oil 1L,10,165.00,5
+SO-1013,2026-11-05,East,Patna Wholesale,Toor Dal 1kg,51,140.00,2.5
+SO-1014,2026-11-05,East,Kolkata Kirana Co,Basmati Rice 5kg,37,₹650.00,2.5
+SO-1015,2026-11-06,East,Kolkata Kirana Co,Tea 500g,31,260.00,0
+SO-1016,2026-11-06,North,Punjab Agro Retail,Detergent 2kg,55,₹310.00,0
+SO-1017,2026-11-06,East,Patna Wholesale,Detergent 2kg,36,₹310.00,5
+SO-1018,2026-11-07,North,Agarwal Traders,Toor Dal 1kg,35,140.00,0
+SO-1019,2026-11-07,North,Punjab Agro Retail,Toor Dal 1kg,46,140.00,5
+SO-1020,2026-11-07,West,Ahmedabad Bazaar,Tea 500g,47,260.00,0
+SO-1021,2026-11-07,North,Delhi Fresh Mart,Toor Dal 1kg,15,140.00,5
+SO-1022,2026-11-07,North,Delhi Fresh Mart,Basmati Rice 5kg,18,₹650.00,0
+SO-1023,2026-11-08,South,Kochi Home Needs,Tea 500g,60,260.00,2.5
+SO-1024,2026-11-08,North,Agarwal Traders,Tea 500g,30,260.00,5
+SO-1025,2026-11-08,East,Kolkata Kirana Co,Tea 500g,60,260.00,5
+SO-1026,2026-11-09,West,Ahmedabad Bazaar,Tea 500g,19,260.00,0
+SO-1027,2026-11-09,North,Agarwal Traders,Sunflower Oil 1L,19,165.00,0
+SO-1028,2026-11-09,North,Delhi Fresh Mart,Detergent 2kg,16,₹310.00,0
+SO-1029,2026-11-09,East,Kolkata Kirana Co,Sunflower Oil 1L,31,165.00,5
+SO-1030,2026-11-10,East,Kolkata Kirana Co,Detergent 2kg,44,₹310.00,0
+SO-1031,2026-11-10,West,Mumbai Corner Stores,Detergent 2kg,30,₹310.00,2.5
+SO-1032,2026-11-10,West,Ahmedabad Bazaar,Basmati Rice 5kg,35,₹650.00,2.5
+SO-1033,2026-11-10,North,Agarwal Traders,Basmati Rice 5kg,18,₹650.00,2.5
+SO-1034,2026-11-11,North,Delhi Fresh Mart,Detergent 2kg,8,₹310.00,0
+SO-1035,2026-11-11,North,Punjab Agro Retail,Sunflower Oil 1L,39,165.00,0
+SO-1036,2026-11-11,East,Kolkata Kirana Co,Basmati Rice 5kg,60,₹650.00,0
+SO-1037,2026-11-12,South,Bengaluru Daily,Toor Dal 1kg,27,140.00,5
+SO-1038,2026-11-12,East,Patna Wholesale,Basmati Rice 5kg,12,₹650.00,2.5
+SO-1039,2026-11-12,West,Ahmedabad Bazaar,Tea 500g,24,260.00,0
+SO-1040,2026-11-12,South,Chennai Supermart,Toor Dal 1kg,52,140.00,0
+SO-1041,2026-11-12,West,Mumbai Corner Stores,Sunflower Oil 1L,38,165.00,0
+SO-1042,2026-11-13,East,Kolkata Kirana Co,Detergent 2kg,6,₹310.00,5
+SO-1043,2026-11-13,East,Kolkata Kirana Co,Toor Dal 1kg,38,140.00,0
+SO-1044,2026-11-13,South,Kochi Home Needs,Sunflower Oil 1L,39,165.00,5
+SO-1045,2026-11-14,South,Bengaluru Daily,Sunflower Oil 1L,56,165.00,0
+SO-1046,2026-11-14,West,Mumbai Corner Stores,Sunflower Oil 1L,17,165.00,5
+SO-1047,2026-11-14,West,Ahmedabad Bazaar,Basmati Rice 5kg,6,₹650.00,0
+SO-1048,2026-11-14,West,Ahmedabad Bazaar,Sunflower Oil 1L,49,165.00,5
+SO-1049,2026-11-15,West,Mumbai Corner Stores,Toor Dal 1kg,28,140.00,0
+SO-1050,2026-11-15,South,Chennai Supermart,Sunflower Oil 1L,35,165.00,0
+SO-1051,2026-11-15,East,Kolkata Kirana Co,Tea 500g,44,260.00,5
+SO-1052,2026-11-15,North,Delhi Fresh Mart,Toor Dal 1kg,56,140.00,0
+SO-1053,2026-11-16,West,Mumbai Corner Stores,Sunflower Oil 1L,35,165.00,0
+SO-1054,2026-11-16,West,Mumbai Corner Stores,Toor Dal 1kg,10,140.00,2.5
+SO-1055,2026-11-17,West,Mumbai Corner Stores,Basmati Rice 5kg,51,₹650.00,0
+SO-1056,2026-11-17,South,Chennai Supermart,Basmati Rice 5kg,14,₹650.00,5
+SO-1057,2026-11-17,West,Mumbai Corner Stores,Sunflower Oil 1L,44,165.00,5
+SO-1058,2026-11-17,West,Mumbai Corner Stores,Toor Dal 1kg,14,140.00,5
+SO-1059,2026-11-17,South,Chennai Supermart,Basmati Rice 5kg,56,₹650.00,0
+SO-1060,2026-11-18,West,Pune Provisions,Sunflower Oil 1L,6,165.00,0
+SO-1061,2026-11-18,South,Kochi Home Needs,Detergent 2kg,20,₹310.00,5
+SO-1062,2026-11-18,East,Patna Wholesale,Detergent 2kg,31,₹310.00,0
+SO-1063,2026-11-19,East,Patna Wholesale,Detergent 2kg,57,₹310.00,5
+SO-1064,2026-11-19,West,Mumbai Corner Stores,Sunflower Oil 1L,39,165.00,0
+SO-1065,2026-11-20,West,Pune Provisions,Detergent 2kg,5,₹310.00,0
+SO-1066,2026-11-20,South,Chennai Supermart,Tea 500g,44,260.00,0
+SO-1067,2026-11-21,East,Patna Wholesale,Basmati Rice 5kg,40,₹650.00,0
+SO-1068,2026-11-21,South,Chennai Supermart,Toor Dal 1kg,7,140.00,0
+SO-1069,2026-11-22,North,Agarwal Traders,Tea 500g,25,260.00,5
+SO-1070,2026-11-22,South,Bengaluru Daily,Toor Dal 1kg,33,140.00,5
+SO-1071,2026-11-22,West,Mumbai Corner Stores,Sunflower Oil 1L,49,165.00,5
+SO-1072,2026-11-22,East,Kolkata Kirana Co,Tea 500g,13,260.00,2.5
+SO-1073,2026-11-22,North,Delhi Fresh Mart,Tea 500g,25,260.00,0
+SO-1074,2026-11-23,West,Pune Provisions,Sunflower Oil 1L,47,165.00,0
+SO-1075,2026-11-23,North,Agarwal Traders,Toor Dal 1kg,14,140.00,0
+SO-1076,2026-11-23,South,Kochi Home Needs,Sunflower Oil 1L,52,165.00,0
+SO-1077,2026-11-24,West,Pune Provisions,Sunflower Oil 1L,15,165.00,2.5
+SO-1078,2026-11-24,West,Ahmedabad Bazaar,Tea 500g,17,260.00,0
+SO-1079,2026-11-24,East,Kolkata Kirana Co,Toor Dal 1kg,6,140.00,0
+SO-1080,2026-11-24,West,Ahmedabad Bazaar,Basmati Rice 5kg,29,₹650.00,0
+SO-1081,2026-11-24,East,Kolkata Kirana Co,Basmati Rice 5kg,55,₹650.00,0
+SO-1082,2026-11-25,North,Delhi Fresh Mart,Toor Dal 1kg,7,140.00,0
+SO-1083,2026-11-25,East,Kolkata Kirana Co,Tea 500g,59,260.00,0
+SO-1084,2026-11-26,South,Bengaluru Daily,Detergent 2kg,41,₹310.00,2.5
+SO-1085,2026-11-26,East,Kolkata Kirana Co,Toor Dal 1kg,8,140.00,0
+SO-1086,2026-11-26,West,Pune Provisions,Toor Dal 1kg,6,140.00,0
+SO-1087,2026-11-26,East,Kolkata Kirana Co,Detergent 2kg,59,₹310.00,0
+SO-1088,2026-11-26,North,Delhi Fresh Mart,Basmati Rice 5kg,34,₹650.00,0
+SO-1089,2026-11-27,West,Ahmedabad Bazaar,Detergent 2kg,13,₹310.00,0
+SO-1090,2026-11-27,South,Chennai Supermart,Sunflower Oil 1L,21,165.00,0
+SO-1091,2026-11-27,South,Chennai Supermart,Toor Dal 1kg,45,140.00,0
+SO-1092,2026-11-27,South,Kochi Home Needs,Tea 500g,37,260.00,0
+SO-1093,2026-11-28,East,Kolkata Kirana Co,Toor Dal 1kg,7,140.00,0
+SO-1094,2026-11-28,North,Punjab Agro Retail,Detergent 2kg,40,₹310.00,0
+SO-1095,2026-11-28,West,Pune Provisions,Tea 500g,11,260.00,2.5
+SO-1096,2026-11-28,West,Mumbai Corner Stores,Tea 500g,37,260.00,0
+SO-1097,2026-11-29,South,Kochi Home Needs,Sunflower Oil 1L,58,165.00,0
+SO-1098,2026-11-29,West,Ahmedabad Bazaar,Basmati Rice 5kg,58,₹650.00,0
+SO-1099,2026-11-29,North,Agarwal Traders,Toor Dal 1kg,32,140.00,0
+SO-1100,2026-11-30,North,Punjab Agro Retail,Tea 500g,60,260.00,5
+SO-1101,2026-11-30,East,Kolkata Kirana Co,Toor Dal 1kg,7,140.00,2.5
+SO-1102,2026-10-20,North,Agarwal Traders,Tea 500g,10,260.00,0
+SO-1103,2026-10-21,North,Agarwal Traders,Tea 500g,10,260.00,0
+SO-1104,2026-10-22,North,Agarwal Traders,Tea 500g,10,260.00,0
+SO-1105,2026-10-23,North,Agarwal Traders,Tea 500g,10,260.00,0
+SO-1106,2026-10-24,North,Agarwal Traders,Tea 500g,10,260.00,0
+SO-1107,2026-10-25,North,Agarwal Traders,Tea 500g,10,260.00,0
